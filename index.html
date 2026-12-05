@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>S.M. Nazmul Ahasan | Full-Stack Web Developer</title>
+  <meta name="description" content="Portfolio of S.M. Nazmul Ahasan, final-year CSE student at AIUB. Projects in React, NestJS, TypeScript and PostgreSQL, with a keen interest in software quality and testing.">
+  <meta property="og:title" content="S.M. Nazmul Ahasan | Full-Stack Web Developer">
+  <meta property="og:description" content="Final-year CSE student at AIUB. Projects in React, NestJS, TypeScript and PostgreSQL.">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to main content</a>
+  <div class="progress" id="progress" aria-hidden="true"></div>
+
+  <!-- ============ NAVBAR ============ -->
+  <header class="nav" id="top">
+    <div class="wrap nav__inner">
+      <a class="brand" href="#top" aria-label="Home">
+        <span class="brand__mark">NA</span>
+        <span class="brand__name">S.M. Nazmul Ahasan</span>
+      </a>
+      <button class="nav__toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav__links" id="navLinks" aria-label="Main">
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#achievements">Achievements</a>
+        <a href="#contact">Contact</a>
+        <a class="btn btn--small" href="Nazmul_Ahasan_CV.pdf" download>Resume</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- ============ HERO ============ -->
+    <section class="hero">
+      <div class="wrap hero__grid">
+        <div class="hero__text reveal">
+          <p class="eyebrow">Final-Year CSE Student </p>
+          <h1>Hi, I'm <span class="grad">S.M. Nazmul Ahasan</span></h1>
+          <p class="hero__role">Aspiring SQA Engineer | Full-Stack Web Developer</p>
+          <p class="typed-line" aria-live="off">I build <span class="typed" id="typed">web applications</span><span class="caret" aria-hidden="true"></span></p>
+          <p class="hero__lead">I work with React, Next.js and NestJS, from REST APIs and databases to the interface people use. I care about software that is tested, reliable and easy to use.</p>
+          <div class="hero__cta">
+            <a class="btn" href="#projects">View Projects</a>
+            <a class="btn btn--ghost" href="Nazmul_Ahasan_CV.pdf" download>Download CV</a>
+          </div>
+          <ul class="social" aria-label="Social links">
+            <li><a href="https://github.com/genesisnazmul" target="_blank" rel="noopener" aria-label="GitHub">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.54-3.88-1.54-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.03 1.76 2.69 1.25 3.35.96.1-.74.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.18-3.09-.12-.29-.51-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.62 1.59.23 2.76.11 3.05.74.81 1.18 1.83 1.18 3.09 0 4.42-2.69 5.39-5.25 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/></svg>
+            </a></li>
+            <li><a href="https://www.linkedin.com/in/sm-nazmul-ahasan" target="_blank" rel="noopener" aria-label="LinkedIn">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>
+            </a></li>
+            <li><a href="mailto:nazmulahasan220@gmail.com" aria-label="Email">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm9 7.2L4.6 7 4 8.2l8 5.6 8-5.6L19.4 7 12 12.2z"/></svg>
+            </a></li>
+          </ul>
+
+          <!-- Stat counters: only keep numbers you can back up. Update "6" as you add projects. -->
+          <ul class="stats">
+            <li><span class="stat__num" data-count="8">8</span><span class="stat__label">Projects built</span></li>
+            <li id="cgpaStat" hidden><span class="stat__num" id="cgpaStatNum">0.00</span><span class="stat__label">CGPA (out of 4.00)</span></li>
+            <!-- <li><span class="stat__num" data-count="4" data-decimals="2">4.00</span><span class="stat__label">Dean's List GPA</span></li> -->
+            <li><span class="stat__num" data-count="2">2</span><span class="stat__label">Honors and certificates</span></li>
+          </ul>
+        </div>
+
+        <div class="hero__art reveal">
+          <!-- Photo card. Save your photo as assets/photo.png (or assets/photo.jpg). -->
+          <div class="pcard">
+            <span class="float float--tl"><i class="dot"></i>Full-Stack Developer</span>
+            <div class="pcard__frame">
+              <img class="pcard__img" src="assets/photo.png" alt="Portrait of S.M. Nazmul Ahasan" width="340" height="391"
+                   onerror="if(this.src.indexOf('photo.png')>-1){this.src='assets/photo.jpg';}else{this.style.display='none';this.nextElementSibling.style.display='grid';}">
+              <div class="pcard__fallback" aria-hidden="true">NA</div>
+              <div class="pcard__cap">
+                <div>
+                  <p class="pcard__name">S.M. Nazmul Ahasan</p>
+                  <p class="pcard__loc">
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>
+                    Mirpur 7, Dhaka
+                  </p>
+                </div>
+                <span class="pill-tag">CSE '27</span>
+              </div>
+            </div>
+            <span class="float float--br"><i class="dot dot--accent"></i>AIUB · CSE</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ ABOUT ============ -->
+    <section class="section" id="about">
+      <div class="wrap">
+        <header class="section__head reveal">
+          <p class="eyebrow">About</p>
+          <h2>A bit about me</h2>
+        </header>
+
+        <div class="about__grid">
+          <div class="about__text reveal">
+            <p>I'm a final-year BSc student in Computer Science and Engineering at American International University-Bangladesh, majoring in software engineering.</p>
+            <p>I enjoy building web applications end to end: designing REST APIs and database relationships with NestJS, TypeORM and PostgreSQL, and building React interfaces with Tailwind CSS. I'm especially interested in how software is tested and kept reliable.</p>
+            <p>My undergraduate thesis is on prescription detection using OCR, which is how I'm learning to work with Python and real-world data.</p>
+
+            <h3 class="mini">Field of interests</h3>
+            <ul class="chips">
+              <li>Software Quality Assurance and Testing</li>
+              <li>Frontend Development</li>
+              <li>Backend Development</li>
+              <li>Software Engineering and SDLC</li>
+              <li>Data Science and Machine Learning</li>
+            </ul>
+          </div>
+
+          <div class="about__edu reveal">
+            <h3 class="mini">Education</h3>
+            <article class="card edu">
+              <p class="edu__date">2023 – 2027</p>
+              <h4>BSc in Computer Science and Engineering</h4>
+              <p class="muted">American International University-Bangladesh (AIUB)</p>
+              <p class="edu__note">Dean's List Honors, Spring 2023-2024</p>
+            </article>
+            <article class="card edu">
+              <p class="edu__date">Science group</p>
+              <h4>Higher Secondary Certificate (HSC)</h4>
+              <p class="muted">Major General Mahmudul Hasan Adarsha College</p>
+              <p class="edu__note">Science · GPA 5.00 / 5.00</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PROJECTS ============ -->
+    <section class="section section--tint" id="projects">
+      <div class="wrap">
+        <header class="section__head reveal">
+          <p class="eyebrow">Projects</p>
+          <h2>Things I've built</h2>
+          <p class="section__sub">Team and individual work. Most cards link to the code.</p>
+        </header>
+
+        <div class="filters reveal" role="group" aria-label="Filter projects">
+          <button class="filter is-active" data-filter="all">All</button>
+          <button class="filter" data-filter="backend">Backend</button>
+          <button class="filter" data-filter="react">React</button>
+          <button class="filter" data-filter="web">HTML, CSS and JS</button>
+          <button class="filter" data-filter="iot">IoT</button>
+          <button class="filter" data-filter="academic">Academic</button>
+        </div>
+
+        <div class="projects" id="projectGrid">
+
+          <!-- PROJECT 1 -->
+          <article class="card project reveal" data-cat="backend">
+            <p class="project__label">Team project · Backend</p>
+            <h3>REVIEWNESS</h3>
+            <p>A multi-role product review platform built by a team of five. I built the Employee module (registration, search, photo upload with file-type and size validation, approval status) and the Industry module (full CRUD and entity relationships).</p>
+            <ul class="chips chips--tags">
+              <li>NestJS</li><li>TypeScript</li><li>TypeORM</li><li>PostgreSQL</li><li>REST APIs</li><li>Git</li>
+            </ul>
+            <div class="project__links">
+              <a href="https://github.com/Suzit-Datta/Reviewness" target="_blank" rel="noopener">Code ↗</a>
+              <!-- Add a live demo link here when you have one:
+              <a href="https://YOUR-LIVE-LINK" target="_blank" rel="noopener">Live demo ↗</a> -->
+            </div>
+          </article>
+
+          <!-- PROJECT: IoT plant watering (group project, no link). Put your picture at assets/iot-watering.jpg -->
+          <article class="card project reveal" data-cat="iot">
+            <figure class="project__media">
+              <img src="assets/iot-watering.jpg" alt="Prototype of the IoT automatic plant watering system" loading="lazy"
+                   onerror="this.parentElement.classList.add('is-empty');this.remove();">
+              <span class="project__ph" aria-hidden="true">IoT</span>
+            </figure>
+            <p class="project__label">Group project · IoT</p>
+            <h3>IoT-Based Automatic Plant Watering System</h3>
+            <p>ESP32-based smart irrigation that waters plants automatically from soil moisture readings, tracks temperature and humidity, and is monitored through the Blynk app. Team of five.</p>
+            <ul class="chips chips--tags">
+              <li>ESP32</li><li>Arduino</li><li>Blynk</li><li>DHT11</li><li>IoT</li>
+            </ul>
+          </article>
+
+          <!-- PROJECT: Visualizing Nature (academic, no link). Add a real description + tags when you have them -->
+          <article class="card project reveal" data-cat="academic">
+            <p class="project__label">Academic project · Computer Graphics</p>
+            <h3>Visualizing Nature</h3>
+            <p>A Computer Graphics course project in C++ and OpenGL that shows how a natural scene changes through the seasons, using animation and visual effects.</p>
+            <ul class="chips chips--tags"><li>C++</li><li>OpenGL</li><li>Computer Graphics</li></ul>
+          </article>
+
+          <!-- PROJECT 2 -->
+          <article class="card project reveal" data-cat="react">
+            <p class="project__label">Personal project · React</p>
+            <h3>Cricket Player Selection App</h3>
+            <p>A single-page React app where users browse players loaded from a JSON file and pick a squad within a coin budget. It validates balance and squad size, refunds a player's price on removal, and shows toast messages.</p>
+            <ul class="chips chips--tags">
+              <li>React</li><li>Vite</li><li>Tailwind CSS</li><li>DaisyUI</li><li>React-Toastify</li>
+            </ul>
+            <div class="project__links">
+              <a href="https://github.com/genesisnazmul/best-11-using-react" target="_blank" rel="noopener">Code ↗</a>
+              <!-- <a href="https://YOUR-LIVE-LINK" target="_blank" rel="noopener">Live demo ↗</a> -->
+            </div>
+          </article>
+
+          <!-- PROJECT 3 -->
+          <article class="card project reveal" data-cat="web">
+            <p class="project__label">Personal project · JavaScript</p>
+            <h3>Emergency Hotline Directory</h3>
+            <p>A responsive directory of 9 national emergency services. Users can like a service, copy its number, call it using a coin balance (20 coins per call), and review a timestamped call history that can be cleared.</p>
+            <ul class="chips chips--tags">
+              <li>HTML</li><li>Tailwind CSS</li><li>JavaScript</li><li>DOM events</li>
+            </ul>
+            <div class="project__links">
+              <a href="https://github.com/genesisnazmul/Emergency-Hotline" target="_blank" rel="noopener">Code ↗</a>
+              <!-- <a href="https://YOUR-LIVE-LINK" target="_blank" rel="noopener">Live demo ↗</a> -->
+            </div>
+          </article>
+
+          <!-- PROJECT 4 -->
+          <article class="card project reveal" data-cat="react">
+            <p class="project__label">Personal project · React</p>
+            <h3>React World</h3>
+            <p>A React app that loads country data and lets users mark countries as visited. It shows the visited count and the visited flags, using lifted state shared between components.</p>
+            <ul class="chips chips--tags">
+              <li>React</li><li>Vite</li><li>JavaScript</li>
+            </ul>
+            <div class="project__links">
+              <a href="https://github.com/genesisnazmul/react-world" target="_blank" rel="noopener">Code ↗</a>
+              <!-- <a href="https://YOUR-LIVE-LINK" target="_blank" rel="noopener">Live demo ↗</a> -->
+            </div>
+          </article>
+
+          <!-- PROJECT 5 -->
+          <article class="card project reveal" data-cat="web">
+            <p class="project__label">Personal project · Frontend</p>
+            <h3>Tea House</h3>
+            <p>A responsive landing page for a tea brand with a banner, product sections and footer, built with Tailwind CSS and Font Awesome icons.</p>
+            <ul class="chips chips--tags">
+              <li>HTML</li><li>Tailwind CSS</li><li>Responsive design</li>
+            </ul>
+            <div class="project__links">
+              <a href="https://github.com/genesisnazmul/tea-house" target="_blank" rel="noopener">Code ↗</a>
+              <!-- <a href="https://YOUR-LIVE-LINK" target="_blank" rel="noopener">Live demo ↗</a> -->
+            </div>
+          </article>
+
+          <!-- PROJECT 6 -->
+          <article class="card project reveal" data-cat="web">
+            <p class="project__label">Personal project · Frontend</p>
+            <h3>Flower Market</h3>
+            <p>A responsive plant shop page built from a Figma design, with a navbar and cart icon, banner, and product cards that switch from 4 columns on desktop to 2 on mobile.</p>
+            <ul class="chips chips--tags">
+              <li>HTML</li><li>CSS</li><li>Responsive design</li><li>Figma to code</li>
+            </ul>
+            <div class="project__links">
+              <a href="https://github.com/genesisnazmul/flower-market" target="_blank" rel="noopener">Code ↗</a>
+              <!-- <a href="https://YOUR-LIVE-LINK" target="_blank" rel="noopener">Live demo ↗</a> -->
+            </div>
+          </article>
+
+          <!-- ADD MORE PROJECTS: copy one <article> block above and edit the text.
+               data-cat must be one of: backend, react, web -->
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SKILLS ============ -->
+    <section class="section" id="skills">
+      <div class="wrap">
+        <header class="section__head reveal">
+          <p class="eyebrow">Skills</p>
+          <h2>My technical toolkit</h2>
+        </header>
+
+        <div class="skills">
+          <article class="card skill reveal">
+            <h3>Frontend</h3>
+            <ul class="chips"><li>React.js</li><li>Tailwind CSS</li><li>DaisyUI</li><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+          </article>
+          <article class="card skill reveal">
+            <h3>Backend</h3>
+            <ul class="chips"><li>NestJS</li><li>Node.js</li><li>REST APIs</li><li>TypeORM</li><li>ASP.NET Core</li></ul>
+          </article>
+          <article class="card skill reveal">
+            <h3>Databases</h3>
+            <ul class="chips"><li>PostgreSQL</li><li>SQL</li></ul>
+          </article>
+          <article class="card skill reveal">
+            <h3>Languages</h3>
+            <ul class="chips"><li>JavaScript</li><li>TypeScript</li><li>Python</li><li>C#</li></ul>
+          </article>
+          <article class="card skill reveal">
+            <h3>Tools</h3>
+            <ul class="chips"><li>Git</li><li>GitHub</li><li>Postman</li></ul>
+          </article>
+          <article class="card skill reveal">
+            <h3>Concepts</h3>
+            <ul class="chips"><li>OOP</li><li>Data Structures and Algorithms</li><li>DBMS</li><li>Software Engineering</li><li>SDLC</li><li>Software Testing</li></ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ THESIS ============ -->
+    <section class="section section--tint" id="thesis">
+      <div class="wrap">
+        <header class="section__head reveal">
+          <p class="eyebrow">Thesis</p>
+          <h2>Undergraduate research</h2>
+        </header>
+        <article class="card thesis reveal">
+          <p class="project__label">In progress</p>
+          <h3>Prescription Detection Using OCR</h3>
+          <p>My undergraduate thesis at AIUB, focused on detecting and reading prescriptions using optical character recognition.</p>
+          <ul class="chips chips--tags"><li>Python</li><li>OCR</li></ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============ ACHIEVEMENTS ============ -->
+    <section class="section" id="achievements">
+      <div class="wrap">
+        <header class="section__head reveal">
+          <p class="eyebrow">Achievements</p>
+          <h2>Honors and certificates</h2>
+        </header>
+
+        <div class="ach__grid">
+          <article class="card ach reveal">
+            <p class="project__label">Honor</p>
+            <h3>Dean's List Honors</h3>
+            <p class="muted">American International University-Bangladesh · Spring 2023-2024</p>
+            <p>Awarded by the Faculty of Science and Technology for earning a 4.00 GPA in the semester.</p>
+            <figure class="cert">
+              <a href="assets/dean-list-certificate.jpg" target="_blank" rel="noopener">
+                <img src="assets/dean-list-certificate.jpg" alt="Dean's List Honors certificate from AIUB, Spring 2023-2024" loading="lazy">
+              </a>
+            </figure>
+          </article>
+
+          <div class="ach__side">
+            <!-- CGPA card: shows automatically when you set MY_CGPA in script.js (search for MY_CGPA). -->
+            <article class="card cgpa reveal" id="cgpaCard" hidden>
+              <p class="project__label">Academic result</p>
+              <p class="cgpa__value"><span class="cgpa__num" id="cgpaNum">0.00</span><span class="cgpa__max">/ 4.00</span></p>
+              <div class="cgpa__bar" role="img" aria-label="CGPA progress bar"><span id="cgpaBar"></span></div>
+              <p class="muted cgpa__note">Cumulative GPA, BSc in CSE at AIUB</p>
+            </article>
+
+            <article class="card ach reveal">
+              <p class="project__label">Certificate</p>
+              <h3>Cisco IT Essentials</h3>
+              <p class="muted">Cisco Networking Academy</p>
+              <p>Completed training in computer hardware, operating systems, software installation, troubleshooting and networking fundamentals.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="section section--tint" id="contact">
+      <div class="wrap">
+        <header class="section__head reveal">
+          <p class="eyebrow">Contact</p>
+          <h2>Let's connect</h2>
+          <p class="section__sub">I'm happy to hear about internships, projects or feedback on my work.</p>
+        </header>
+
+        <div class="contact reveal">
+          <a class="card contact__item" href="mailto:nazmulahasan220@gmail.com">
+            <span class="contact__label">Email</span>
+            <span class="contact__value">nazmulahasan220@gmail.com</span>
+          </a>
+          <a class="card contact__item" href="https://www.linkedin.com/in/sm-nazmul-ahasan" target="_blank" rel="noopener">
+            <span class="contact__label">LinkedIn</span>
+            <span class="contact__value">Connect with me</span>
+          </a>
+          <a class="card contact__item" href="https://github.com/genesisnazmul" target="_blank" rel="noopener">
+            <span class="contact__label">GitHub</span>
+            <span class="contact__value">github.com/genesisnazmul</span>
+          </a>
+        </div>
+
+        <p class="contact__cta reveal">
+          <a class="btn" href="mailto:nazmulahasan220@gmail.com">Send me an email</a>
+          <a class="btn btn--ghost" href="Nazmul_Ahasan_CV.pdf" download>Download CV</a>
+        </p>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer__inner">
+      <p>© <span id="year">2026</span> S.M. Nazmul Ahasan</p>
+      <ul class="footer__links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
